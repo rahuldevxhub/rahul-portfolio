@@ -20,7 +20,7 @@ const Contact = ({ darkMode }) => {
     toast.error('please provide all fields');
     return
    }
-   const res = await axios.post('http://localhost:8080/api/v1/portfolio/sendEmail',{firstName, email, lastName,phone, msg});
+   const res = await axios.post( `${import.meta.env.VITE_API_URL}/api/v1/portfolio/sendEmail`,{firstName, email, lastName,phone, msg});
    if(res.data.success){
     toast.success(res.data.message)
    }else{
