@@ -9,9 +9,10 @@ const app = express();
 
 
 app.use(cors({
-  origin: "https://rahul-portfolio-brown-one.vercel.app/",
+  origin: "https://rahul-portfolio-brown-one.vercel.app",
   credentials: true
 }));
+
 app.use(express.json());
 
 app.use('/api/v1/portfolio',router);
