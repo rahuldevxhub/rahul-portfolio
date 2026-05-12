@@ -9,7 +9,9 @@ const app = express();
 
 
 app.use(cors({
-  origin: "https://rahul-portfolio-brown-one.vercel.app",
+  origin: [
+     "http://localhost:5173",
+    "https://rahul-portfolio-brown-one.vercel.app",],
   credentials: true
 }));
 
