@@ -131,7 +131,7 @@ const Navbar = ({darkMode , toggleDarkMode}) => {
 
           </motion.button>
           <motion.a
-          herf='#contact'
+          href='#contact'
           whileHover={{scale:1.05}}
           whileTap={{scale:0.95}}
           className={`hidden lg:block px-6 py-2 font-semibold 
@@ -191,7 +191,7 @@ const Navbar = ({darkMode , toggleDarkMode}) => {
                 <a
                  
                   key={item.name}
-                  herf={item.link}
+                  href={item.link}
                   onClick={() => handleNavClick(item.name)}
                   className='block'
                 >
@@ -221,7 +221,7 @@ const Navbar = ({darkMode , toggleDarkMode}) => {
         ))
               }
               <motion.a
-              herf='#contact'
+              href='#contact'
               onClick={() => setIsMenuOpen(false)}
               whileTap={{scale:0.95}}
               className={`block py-3 px-4 text-center font-semibold rounded-lg bg-linear-to-r ${colors.button}

@@ -29,7 +29,7 @@ const sendEmailController = async (req, res) => {
 
     return res.status(200).send({
       success: true,
-      message: "Mail successfully sent",
+      message: "We’ll be in touch soon",
     });
 
   } catch (error) {

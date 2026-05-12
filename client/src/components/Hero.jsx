@@ -11,18 +11,34 @@ import { SiExpress, SiMongodb } from "react-icons/si";
 
 const Hero = ({ darkMode }) => {
   const socialIcons = [
-    { icon: InstagramIcon, alt: "Instagram" ,link:"https://www.instagram.com/rahul.rajak.09/" },
-    { icon: LinkedInIcon, alt: "Linkedin",link:"https://www.linkedin.com/in/rahul-kumar-rajak-031565347/" },
-    { icon: GitHubIcon, alt: "GitHub" ,link:"https://github.com/rahuldevxhub" },
-    { icon: EmailIcon, alt: "Email", link:"mailto:rahulrajakchas321@gmail.com" },
+    {
+      icon: InstagramIcon,
+      alt: "Instagram",
+      link: "https://www.instagram.com/rahul.rajak.09/",
+    },
+    {
+      icon: LinkedInIcon,
+      alt: "Linkedin",
+      link: "https://www.linkedin.com/in/rahul-kumar-rajak-031565347/",
+    },
+    {
+      icon: GitHubIcon,
+      alt: "GitHub",
+      link: "https://github.com/rahuldevxhub",
+    },
+    {
+      icon: EmailIcon,
+      alt: "Email",
+      link: "mailto:rahulrajakchas321@gmail.com",
+    },
   ];
   const socialLinks = {
-  github: "https://github.com/rahuldevxhub",
-  instagram: "https://www.instagram.com/rahul.rajak.09/",
-  linkedin: "https://www.linkedin.com/in/rahul-kumar-rajak-031565347/",
-  mail:"mailto:rahulrajakchas321@gmail.com"
-};
-  
+    github: "https://github.com/rahuldevxhub",
+    instagram: "https://www.instagram.com/rahul.rajak.09/",
+    linkedin: "https://www.linkedin.com/in/rahul-kumar-rajak-031565347/",
+    mail: "mailto:rahulrajakchas321@gmail.com",
+  };
+
   const darkTheme = {
     textPrimary: "text-white",
     textSecondary: "text-gray-300",
@@ -106,9 +122,9 @@ const Hero = ({ darkMode }) => {
                     Download CV
                   </button>
                 </a>
-                <a herf={socialLinks.mail} target="_blank" className="w-full sm:w-auto">
+                <a href={"#contact"} className="w-full sm:w-auto">
                   <button
-                    className={`w-auto sm:w-auto inline-flex items ${theme.buttonSecondary} justify-center text-white bg-linear-to-r  border-0 py-3 px-6 sm:px-8 hover:shadow-[0_0_40px_rgba(225, 165,0,0.7)] rounded-full text-base sm:text-lg font-semibold transition-all duration-300 transform`}
+                    className={`w-auto sm:w-auto inline-flex items ${theme.buttonSecondary} justify-center text-gray-900 bg-linear-to-r  border-0 py-3 px-6 sm:px-8 hover:shadow-[0_0_40px_rgba(225, 165,0,0.7)] rounded-full text-base sm:text-lg font-semibold transition-all duration-300 transform`}
                   >
                     <EmailIcon className="w-4 h-4 sm:w-5 sm:h-5  mr-2" />
                     Contact
@@ -125,7 +141,6 @@ const Hero = ({ darkMode }) => {
             <div className="flex justify-center">
               <div className="relative">
                 <div className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500">
-                  
                   <div
                     className="w-fit rounded-3xl p-[2px] bg-linear-to-r from-cyan-500 via-purple-500 to-pink-500 shadow-[0_0_40px_rgba(168,85,247,0.6)] hover:scale-105 transition duration-500"
                     style={{
@@ -177,47 +192,45 @@ const Hero = ({ darkMode }) => {
                       <p className="text-gray-400">$ connect</p>
                       <div className="flex gap-3 mt-2">
                         <a href={socialLinks.instagram} target="_blank">
-                        <InstagramIcon className="text-blue-400 cursor-pointer hover:scale-110 transition" />
+                          <InstagramIcon className="text-blue-400 cursor-pointer hover:scale-110 transition" />
                         </a>
                         <a href={socialLinks.github} target="_blank">
-                        <GitHubIcon className="text-white cursor-pointer hover:scale-110 transition" />
+                          <GitHubIcon className="text-white cursor-pointer hover:scale-110 transition" />
                         </a>
-                        <a href={socialLinks.mail} target="_blank">
-                        <EmailIcon className="text-pink-400 cursor-pointer hover:scale-110 transition" />
+                        <a href={"#contact"} >
+                          <EmailIcon className="text-pink-400 cursor-pointer hover:scale-110 transition" />
                         </a>
                         <a href={socialLinks.linkedin} target="_blank">
-                        <LinkedInIcon className="text-blue-400 cursor-pointer hover:scale-110 transition" />
+                          <LinkedInIcon className="text-blue-400 cursor-pointer hover:scale-110 transition" />
                         </a>
                       </div>
                     </div>
                   </div>
                 </div>
-                <div className=" mt-12 inline-block px-6 py-3 rounded-2xl 
+                <div
+                  className=" mt-12 inline-block px-6 py-3 rounded-2xl 
   bg-white/5 backdrop-blur-md 
   border border-white/10 
   shadow-[0_0_20px_rgba(168,85,247,0.2)]"
-   data-aos="fade-left"
-            data-aos-delay="400"
-             style={{
-                      animation: "float 4s ease-in-out infinite",
-                    }}>
+                  data-aos="fade-left"
+                  data-aos-delay="400"
+                  style={{
+                    animation: "float 4s ease-in-out infinite",
+                  }}
+                >
+                  <p className="font-mono text-sm sm:text-base flex items-center gap-2">
+                    <span className="text-pink-400">const</span>
 
-  <p className="font-mono text-sm sm:text-base flex items-center gap-2">
-    
-    <span className="text-pink-400">const</span>
-    
-    <span className="text-cyan-400">developer</span>
-    
-    <span className="text-gray-300">=</span>
-    
-    <span className="text-yellow-400">"Rahul"</span>
-    
-    <span className="text-gray-300">;</span>
+                    <span className="text-cyan-400">developer</span>
 
-  </p>
-</div>
+                    <span className="text-gray-300">=</span>
+
+                    <span className="text-yellow-400">"Rahul"</span>
+
+                    <span className="text-gray-300">;</span>
+                  </p>
+                </div>
               </div>
-              
             </div>
           </div>
         </div>

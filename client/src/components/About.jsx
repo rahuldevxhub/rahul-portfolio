@@ -5,14 +5,12 @@ import YouTubeIcon from "@mui/icons-material/YouTube";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import EmailIcon from "@mui/icons-material/Email";
 const About = ({ darkMode }) => {
-
-const socialLinks = {
-  github: "https://github.com/rahuldevxhub",
-  instagram: "https://www.instagram.com/rahul.rajak.09/",
-  linkedin: "https://www.linkedin.com/in/rahul-kumar-rajak-031565347/",
-  mail:"mailto:rahulrajakchas321@gmail.com"
-};
-
+  const socialLinks = {
+    github: "https://github.com/rahuldevxhub",
+    instagram: "https://www.instagram.com/rahul.rajak.09/",
+    linkedin: "https://www.linkedin.com/in/rahul-kumar-rajak-031565347/",
+    mail: "mailto:rahulrajakchas321@gmail.com",
+  };
 
   return (
     <section
@@ -21,7 +19,7 @@ const socialLinks = {
         darkMode ? "bg-gray-900" : "bg-gray-50"
       }`}
     >
-      <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+      <div className="max-w-10xl w-full grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
         <figure
           data-aos="fade-up"
           data-aos-delay="300"
@@ -65,28 +63,36 @@ const socialLinks = {
             data-aos="fade-up"
             data-aos-delay="500"
           >
-           I’m a MERN Stack Developer with hands-on experience building full-stack applications using MongoDB, Express, React, and Node.js. I’ve developed projects like a Todo App with authentication and CRUD operations, focusing on performance and clean UI.
+            I am a MERN Stack Developer with a strong focus on building
+            scalable, high-performance, and user-friendly web applications. I
+            specialize in MongoDB, Express.js, React, and Node.js, and enjoy
+            turning complex problems into simple, efficient solutions. I have
+            hands-on experience in developing full-stack projects with clean
+            architecture, REST APIs, and responsive UI design. I am passionate
+            about writing clean code, improving application performance, and
+            continuously learning modern web technologies. My goal is to build
+            impactful digital products that deliver great user experiences and
+            solve real-world problems.
           </p>
           <div
             className="flex flex-wrap justify-center lg:justify-start gap-4 sm:gap-6 lg:gap-8 mb-6 sm:mb-8"
             data-aos="zoom-in"
             data-aos-delay="600"
           >
-            <div className="flex gap-3 mt-2">
-              <a herf={socialLinks.instagram} >
-                <InstagramIcon className="text-blue-400 cursor-pointer hover:scale-110 transition" />
+            <div className="flex gap-4 mt-2">
+              <a herf={socialLinks.instagram}>
+                <InstagramIcon style={{ fontSize: 34 }} className=" text-gray-400cursor-pointer hover:scale-110 transition" />
               </a>
-                        <a href={socialLinks.github} target="_blank">
-                        <GitHubIcon className="text-white cursor-pointer hover:scale-110 transition" />
-                        </a>
-                        <a href={socialLinks.mail} target="_blank">
-                        <EmailIcon className="text-pink-400 cursor-pointer hover:scale-110 transition" />
-                        </a>
-                        <a href={socialLinks.linkedin} target="_blank">
-                        <LinkedInIcon className="text-blue-400 cursor-pointer hover:scale-110 transition" />
-                        </a>
-                      </div>
-                      
+              <a href={socialLinks.github} target="_blank">
+                <GitHubIcon style={{ fontSize: 34 }} className={darkMode ? "text-white cursor-pointer hover:scale-110 transition" : "text-gray-900 cursor-pointer hover:scale-110 transition"}/>
+              </a>
+              <a href={"#contact"}>
+                <EmailIcon style={{ fontSize: 34 }} className="text-pink-400 cursor-pointer hover:scale-110 transition" />
+              </a>
+              <a href={socialLinks.linkedin} target="_blank">
+                <LinkedInIcon style={{ fontSize: 34 }} className="text-blue-400 cursor-pointer hover:scale-110 transition" />
+              </a>
+            </div>
           </div>
         </article>
       </div>
@@ -95,3 +101,4 @@ const socialLinks = {
 };
 
 export default About;
+{/*   */}

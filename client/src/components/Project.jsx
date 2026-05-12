@@ -2,31 +2,46 @@ import React from "react";
 import {  FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.png";
+import project3 from "../assets/project3.png";
+
 
 const Project = ({darkMode}) => {
   const projects = [
     {
       id: 1,
-      title: "MERN Todo App",
-      desc: "A full-stack task management app using MongoDB, Express, React, and Node.js with features like task creation, editing, deletion, and user authentication.",
-      image: project1,
-       demo: "https://todo-mern-fullstack-app-git-master-rahul-kumar-rajaks-projects.vercel.app",
-       gitRepo:'https://github.com/rahuldevxhub/todo-mern-fullstack-app',
+      title: "Chat App By Rahul",
+      desc: "This application allows users to register, log in, and communicate in real time with other users through a clean and interactive interface. It supports both instant messaging and user presence features, making conversations feel live and dynamic.",
+      image: project3,
+       demo: "https://mern-chat-app-63nq.vercel.app",
+       gitRepo:'https://github.com/rahuldevxhub/mern-chatApp',
       tags: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "MERN Stack"],
     },
      {
       id: 2,
       title: "Personal Portfolio Website",
-      desc: "A personal portfolio website built with React (Vite) to showcase my work, skills, and projects with a responsive and modern UI.",
+      desc: "The application enables users to create, update, delete, and track tasks in real time. All tasks are securely stored in a MongoDB database, ensuring data persistence across sessions. The frontend is built with React + Vite, providing a fast and interactive UI, while the backend is powered by Express.js and Node.js, handling RESTful APIs and database operations.",
       image: project2,
+       demo: "https://rahul-portfolio-brown-one.vercel.app/",
+       gitRepo:'https://github.com/rahuldevxhub/rahul-portfolio',
+      tags: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "MERN Stack"],
+    },
+    {
+      id: 3,
+      title: "ToDo Mern App",
+      desc: "This application allows users to manage their personal tasks in a structured and persistent way. Users can add new todos, mark tasks as completed, edit existing tasks, and delete them when no longer needed. All data is securely stored in a MongoDB database, ensuring tasks remain saved even after page refresh or logout.",
+       demo: "https://todo-mern-fullstack-app.vercel.app/",
+       gitRepo:'https://github.com/rahuldevxhub/todo-mern-fullstack-app',
+      image: project1,
       tags: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "MERN Stack"],
     },
   ];
   return (
   <section
-  id='projects' style={{
+  id='projects' 
+  
+  style={{
     backgroundColor: darkMode ?  '#111827' :'#f9fafb'
-  }} className="relative py-24">
+  }} className="relative py-24 scroll-mt-24">
     <div className="container mx-auto px-4 text-center"
     data-aos='fade-up'>
       <h2 className="text-3xl sm:text-4xl font-bold mb-3" style={{
