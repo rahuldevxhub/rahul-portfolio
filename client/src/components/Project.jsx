@@ -19,7 +19,7 @@ const Project = ({darkMode}) => {
      {
       id: 2,
       title: "Personal Portfolio Website",
-      desc: "The application enables users to create, update, delete, and track tasks in real time. All tasks are securely stored in a MongoDB database, ensuring data persistence across sessions. The frontend is built with React + Vite, providing a fast and interactive UI, while the backend is powered by Express.js and Node.js, handling RESTful APIs and database operations.",
+      desc: "A modern and fully responsive personal portfolio website built to showcase my skills, projects, and experience as a MERN Stack Developer. The application features a clean and interactive user interface with smooth animations, responsive layouts, dark/light mode functionality, and easy navigation across different sections.",
       image: project2,
        demo: "https://rahul-portfolio-brown-one.vercel.app/",
        gitRepo:'https://github.com/rahuldevxhub/rahul-portfolio',
